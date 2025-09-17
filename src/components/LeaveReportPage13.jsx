@@ -7,6 +7,7 @@ const LeaveReportPage13 = () => {
     <>
       <Navbar />
       <State13 />
+      
     </>
   );
 };
